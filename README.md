@@ -1,16 +1,65 @@
-# React + Vite
+🕌 Adhan Timing App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React + Vite web application that displays daily Islamic prayer times with a live countdown to the next prayer.
+Users can select cities, add them to favorites, and optionally enable the Adhan sound.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🕒 Next Prayer Countdown
 
-## React Compiler
+Shows the upcoming prayer with a live timer.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📅 Daily Prayer Times
 
-## Expanding the ESLint configuration
+Fajr
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dhuhr
+
+Asr
+
+Maghrib
+
+Isha
+
+🌍 City Selection
+
+View prayer times for different cities.
+
+⭐ Favorite Cities
+
+Save cities for quick access.
+
+🔊 Adhan Audio
+
+Enable Adhan sound for prayer time.
+
+📆 Hijri Date Display
+
+🎨 Modern UI
+
+Clean interface with a background image and responsive layout.
+
+🛠️ Tech Stack
+
+React
+
+Vite
+
+JavaScript (ES6+)
+
+CSS
+
+Prayer Times API
+
+📂 Project Structure
+src/
+ ├── assets/
+ ├── App.jsx
+ ├── App.css
+ ├── index.css
+ └── main.jsx
+
+public/
+ ├── azan12.mp3
+ ├── azan14.mp3
+ └── bg.jpg
